@@ -4,7 +4,7 @@ The application programming interface enables programmatic access to the data pr
 
 Please note that the data is distributed under the terms of the [CC BY-SA 4.0 licence](https://creativecommons.org/licenses/by-sa/4.0/) licence. When using the data, please acknowledge the following article:
 
-Majka, P., Chaplin, T. A., Yu, H.-H., Tolpygo, A., Mitra, P. P., Wójcik, D. K., & Rosa, M. G. P. (2016). Towards a comprehensive atlas of cortical connections in a primate brain: Mapping tracer injection studies of the common marmoset into a reference digital template. Journal of Comparative Neurology, 524(11), 2161–2181. [http://doi.org/10.1002/cne.24023](http://doi.org/10.1002/cne.24023).
+Majka, P., Chaplin, T. A., Yu, H.-H., Tolpygo, A., Mitra, P. P., Wójcik, D. K., & Rosa, M. G. P. (2016). _Towards a comprehensive atlas of cortical connections in a primate brain: Mapping tracer injection studies of the common marmoset into a reference digital template_. Journal of Comparative Neurology, 524(11), 2161–2181. [http://doi.org/10.1002/cne.24023](http://doi.org/10.1002/cne.24023).
 
 ## The current version of the API (1.0) offers the following functions:
 1. [List Injections](#list_injections)
