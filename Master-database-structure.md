@@ -4,7 +4,9 @@ This wiki page describes the structure (schema) of the master database which agg
 
 Please note that the data is distributed under the terms of the [CC BY-SA 4.0 licence](https://creativecommons.org/licenses/by-sa/4.0/) licence. When using the data, please acknowledge the following article:
 
-Majka, P., Chaplin, T. A., Yu, H.-H., Tolpygo, A., Mitra, P. P., Wójcik, D. K., & Rosa, M. G. P. (2016). Towards a comprehensive atlas of cortical connections in a primate brain: Mapping tracer injection studies of the common marmoset into a reference digital template. Journal of Comparative Neurology, 524(11), 2161–2181. [http://doi.org/10.1002/cne.24023](http://doi.org/10.1002/cne.24023).
+* Majka P., Bai S., Bakola S., Bednarek S., Chan J.C., Jermakow N., Passarelli L., Reser D.H., Theodoni P., Worthy K.H., Wang X-J., Wójcik D.K., Mitra P.P. & Rosa M.G.P. (2020). _Open access resource for cellular-resolution analyses of corticocortical connectivity in the marmoset monkey_. Nature Communications. http://doi.org/10.1038/s41467-020-14858-0.
+
+* Majka, P., Chaplin, T. A., Yu, H.-H., Tolpygo, A., Mitra, P. P., Wójcik, D. K., & Rosa, M. G. P. (2016). _Towards a comprehensive atlas of cortical connections in a primate brain: Mapping tracer injection studies of the common marmoset into a reference digital template_. Journal of Comparative Neurology, 524(11), 2161–2181. [http://doi.org/10.1002/cne.24023](http://doi.org/10.1002/cne.24023).
 
 
 ## SQLite export (version 1.0) schema overview:
