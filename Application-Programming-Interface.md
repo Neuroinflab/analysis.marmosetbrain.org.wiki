@@ -1,11 +1,8 @@
-# Marmoset Brain Architecture Project API Documentation
+# Marmoset Brain Connectivity Atlas API Documentation
 
 The application programming interface enables programmatic access to the data presented in the http://analysis.marmosetbrain.org interface. You can use this API to retrieve various kinds of datasets for the purpose of your research.
-
-Please note that the data is distributed under the terms of the [CC BY-SA 4.0 licence](https://creativecommons.org/licenses/by-sa/4.0/) licence. When using the data, please acknowledge the following articles:
-
-* Majka P., Bai S., Bakola S., Bednarek S., Chan J.C., Jermakow N., Passarelli L., Reser D.H., Theodoni P., Worthy K.H., Wang X-J., Wójcik D.K., Mitra P.P. & Rosa M.G.P. (2020). _Open access resource for cellular-resolution analyses of corticocortical connectivity in the marmoset monkey_. Nature Communications. http://doi.org/10.1038/s41467-020-14858-0.
-
+Please note that the data is distributed under the terms of the [CC BY-SA 4.0 licence](https://creativecommons.org/licenses/by-sa/4.0/). When using the data, please acknowledge the following articles:
+* Majka P., Bai S., Bakola S., Bednarek S., Chan J.C., Jermakow N., Passarelli L., Reser D.H., Theodoni P., Worthy K.H., Wang X-J., Wójcik D.K., Mitra P.P. & Rosa M.G.P. (2020). _Open access resource for cellular-resolution analyses of corticocortical connectivity in the marmoset monkey_. Nature Communications. [http://doi.org/10.1038/s41467-020-14858-0](http://doi.org/10.1038/s41467-020-14858-0).
 * Majka, P., Chaplin, T. A., Yu, H.-H., Tolpygo, A., Mitra, P. P., Wójcik, D. K., & Rosa, M. G. P. (2016). _Towards a comprehensive atlas of cortical connections in a primate brain: Mapping tracer injection studies of the common marmoset into a reference digital template_. Journal of Comparative Neurology, 524(11), 2161–2181. [http://doi.org/10.1002/cne.24023](http://doi.org/10.1002/cne.24023).
 
 ## The current version of the API (1.0) offers the following functions:
@@ -25,9 +22,9 @@ Lists all injections published on the [http://marmosetbrain.org](http://marmoset
 ### Properties
 Property|Data Type|Description
 -----|-----|-----
-`id`|String|Unique identifier of the injection in system
+`id`|String|Unique identifier of the injection in the system
 [`case_id`](#list_cases)|String|Unique identifier of the case studied
-`display_name`|String|Human readable identifier of the case without unnecessary underlying technicalities
+`display_name`|String|Human-readable identifier of the case without unnecessary underlying technicalities
 [`area`](#list_areas)|String|The target area of the injection
 `section`|String|The section which the injection site is at
 [`tracer`](#list_tracers)|String|The tracer used in this injection
@@ -266,7 +263,7 @@ http://www.marmosetbrain.org/api/v1/flne_areas
     "flne",
     "log10_flne"
     ],
-    _comments: "# This file contains FLNe values for all areas # Columns description: # 1) Target: area receieving the projection, # 2) Source: area sending the projection, # 3) FLNe: fraction of extrinsic labelled neurons, # 4) log10_flne: log10(FLNe). # timestamp (UTC): 2018-01-16 05:11:19 # # This dataset has been downloaded from the # Marmoset Brain Architecture Project # http://www.marmosetbrain.org/ # # The data is released under the terms of CC BY 4.0 license # (https://creativecommons.org/licenses/by/4.0/). # Please follow the citation policy: # http://www.marmosetbrain.org/ # ",
+    _comments: "# This file contains FLNe values for all areas # Columns description: # 1) Target: area receiving the projection, # 2) Source: area sending the projection, # 3) FLNe: fraction of extrinsic labelled neurons, # 4) log10_flne: log10(FLNe). # timestamp (UTC): 2018-01-16 05:11:19 # # This dataset has been downloaded from the # Marmoset Brain Connectivity Atlas # http://www.marmosetbrain.org/ # # The data is released under the terms of CC BY 4.0 license # (https://creativecommons.org/licenses/by/4.0/). # Please follow the citation policy: # http://www.marmosetbrain.org/ # ",
     areas: [
         [
         "OPt",
@@ -286,7 +283,7 @@ Lists the retrograde connectivity pattern for a selected injection.
 ### Parameters
 Property|Description
 -----|-----
-[`injection_id`](#list_injections) (**Required**)|Unique identifier of the injection in system.
+[`injection_id`](#list_injections) (**Required**)|Unique identifier of the injection in the system.
 `format`|Specify the return format of the result, possible values <i>JSON</i>, <i>CSV</i>
 
 ### Properties
@@ -318,7 +315,7 @@ http://www.marmosetbrain.org/api/v1/flne_injections?injection_id=CJ173-DY
         "flne",
         "log10_flne"
     ],
-    _comments: "# This file contains a FLNe values and cell count # for an injection into A4ab in the animal CJ173 # using the DY tracer # Columns description: # 1) Case_id: animal identifier, # 2) Tracer_id: tracer type, # 3) Target: area receieving the projection, # 4) Source: area sending the projection, # 5) Cell_count: the actual number of labelled # cells found in the source area, # 6) FLNe: fraction of extrinsic labelled neurons, # 7) log10_flne: log10(FLNe). # timestamp (UTC): 2018-01-16 06:00:04 # # This dataset has been downloaded from the # Marmoset Brain Architecture Project # http://www.marmosetbrain.org/ # # The data is released under the terms of CC BY 4.0 license # (https://creativecommons.org/licenses/by/4.0/). # Please follow the citation policy: # http://www.marmosetbrain.org/ # ",
+    _comments: "# This file contains a FLNe values and cell count # for an injection into A4ab in the animal CJ173 # using the DY tracer # Columns description: # 1) Case_id: animal identifier, # 2) Tracer_id: tracer type, # 3) Target: area receiving the projection, # 4) Source: area sending the projection, # 5) Cell_count: the actual number of labelled # cells found in the source area, # 6) FLNe: fraction of extrinsic labelled neurons, # 7) log10_flne: log10(FLNe). # timestamp (UTC): 2018-01-16 06:00:04 # # This dataset has been downloaded from the # Marmoset Brain Connectivity Atlas # http://www.marmosetbrain.org/ # # The data is released under the terms of CC BY 4.0 license # (https://creativecommons.org/licenses/by/4.0/). # Please follow the citation policy: # http://www.marmosetbrain.org/ # ",
     areas: [
         [
         "CJ173",
@@ -336,19 +333,19 @@ http://www.marmosetbrain.org/api/v1/flne_injections?injection_id=CJ173-DY
 ```
 
 ## <a id="flne_cell">Retrieve Cells</a>
-Returns detailed information on the individual labelled cells identified in a specific injection.
+Returns detailed information on the individual labelled cells identified in a selected injection.
 
 ### Parameters
 Property|Description
 -----|-----
-[`injection_id`](#list_injections) (**Required**)|Unique identifier of the injection in system
+[`injection_id`](#list_injections) (**Required**)|Unique identifier of the injection in the system
 `format`|The return format of the data, default to <i>JSON</i>. Supported formats including <i>CSV</i>, <i>JSON</i>
 
 ### Properties
 Property|Data Type|Description
 -----|-----|-----
-[`case_id`](#list_cases)|String|Unique identifier of the case in system
-[`tracer_id`](#list_tracers)|String|Unique identifier of the tracer type in system
+[`case_id`](#list_cases)|String|Unique identifier of the case in the system
+[`tracer_id`](#list_tracers)|String|Unique identifier of the tracer type in the system
 [`target`](#list_areas)|String|Area receiving the projection
 [`source`](#list_areas)|String|Area sending the projection
 `M-L`|String|Mediolateral stereotaxic coordinate (mm): The values increase towards the lateral direction
@@ -397,10 +394,12 @@ Download zip packaged NIfTI format image of the tracer data.
 ### Parameters
 Property|Description
 -----|-----
-[`injection_id`](#list_injections) (**Required**)|Unique identifier of the injection in system
+[`injection_id`](#list_injections) (**Required**)|Unique identifier of the injection in the system
+
+### Example link
+http://www.marmosetbrain.org/api/v1/volume_map?injection_id=CJ173-DY
 
 ### Response
 A binary data response containing the zip file of the results in NIfTI format.
 
-### Example link
-http://www.marmosetbrain.org/api/v1/volume_map?injection_id=CJ173-DY
+
