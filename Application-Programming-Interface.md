@@ -1,12 +1,12 @@
 # Marmoset Brain Connectivity Atlas API Documentation
 
-The application programming interface enables programmatic access to the data presented in the http://analysis.marmosetbrain.org interface. You can use this API to retrieve various kinds of datasets for the purpose of your research.
+The application programming interface enables programmatic access to the data presented in the https://analysis.marmosetbrain.org interface. You can use this API to retrieve various kinds of datasets for the purpose of your research.
 
 Please note that the data is distributed under the terms of the [CC BY-SA 4.0 licence](https://creativecommons.org/licenses/by-sa/4.0/). When using the data, please acknowledge the following articles:
 
-* Majka P., Bai S., Bakola S., Bednarek S., Chan J.C., Jermakow N., Passarelli L., Reser D.H., Theodoni P., Worthy K.H., Wang X-J., Wójcik D.K., Mitra P.P. & Rosa M.G.P. (2020). _Open access resource for cellular-resolution analyses of corticocortical connectivity in the marmoset monkey_. Nature Communications. [http://doi.org/10.1038/s41467-020-14858-0](http://doi.org/10.1038/s41467-020-14858-0).
+* Majka P., Bai S., Bakola S., Bednarek S., Chan J.C., Jermakow N., Passarelli L., Reser D.H., Theodoni P., Worthy K.H., Wang X-J., Wójcik D.K., Mitra P.P. & Rosa M.G.P. (2020). _Open access resource for cellular-resolution analyses of corticocortical connectivity in the marmoset monkey_. Nature Communications. [https://doi.org/10.1038/s41467-020-14858-0](https://doi.org/10.1038/s41467-020-14858-0).
 
-* Majka, P., Chaplin, T. A., Yu, H.-H., Tolpygo, A., Mitra, P. P., Wójcik, D. K., & Rosa, M. G. P. (2016). _Towards a comprehensive atlas of cortical connections in a primate brain: Mapping tracer injection studies of the common marmoset into a reference digital template_. Journal of Comparative Neurology, 524(11), 2161–2181. [http://doi.org/10.1002/cne.24023](http://doi.org/10.1002/cne.24023).
+* Majka, P., Chaplin, T. A., Yu, H.-H., Tolpygo, A., Mitra, P. P., Wójcik, D. K., & Rosa, M. G. P. (2016). _Towards a comprehensive atlas of cortical connections in a primate brain: Mapping tracer injection studies of the common marmoset into a reference digital template_. Journal of Comparative Neurology, 524(11), 2161–2181. [https://doi.org/10.1002/cne.24023](https://doi.org/10.1002/cne.24023).
 
 ## The current version of the API (1.0) offers the following functions:
 1. [List Injections](#list_injections)
@@ -20,7 +20,7 @@ Please note that the data is distributed under the terms of the [CC BY-SA 4.0 li
 9. [Download tracer data as 3D volume](#nifti_injection)
 
 ## <a id="list_injections">List injections</a>
-Lists all injections published on the [http://marmosetbrain.org](http://marmosetbrain.org) portal.
+Lists all injections published on the [https://marmosetbrain.org](https://marmosetbrain.org) portal.
 
 ### Properties
 Property|Data Type|Description
@@ -39,7 +39,7 @@ Property|Data Type|Description
 `memo`|String|Expert anatomist comment aimed at helping detailed interpretation the injection
 
 ### Example link
-http://www.marmosetbrain.org/api/v1/injections
+https://www.marmosetbrain.org/api/v1/injections
 
 ### Example response
 ```
@@ -49,10 +49,10 @@ http://www.marmosetbrain.org/api/v1/injections
     injections: [
         {
         memo: "DY injection in the caudal part of area 8b. Pattern of label is similar to FB injection suggesting no involvement of cortex caudal to 8b (area 6M).",
-        url_to_highres_viewer: "http://www.marmosetbrain.org/goto/CJ74/r17b/13.145892/6.221157/3",
+        url_to_highres_viewer: "https://www.marmosetbrain.org/goto/CJ74/r17b/13.145892/6.221157/3",
         M-L: "0.19",
         A-P: "13.28",
-        url_to_flatmap_image: "http://flatmap.marmosetbrain.org/flatmap/CJ74/DY.png",
+        url_to_flatmap_image: "https://flatmap.marmosetbrain.org/flatmap/CJ74/DY.png",
         id: "CJ74-DY",
         display_name: "CJ74-DY",
         section: "r17b",
@@ -85,7 +85,7 @@ Property|Data Type|Description
 `memo`|String|Expert anatomist comment on the animal and the experiment
 
 ### Example link
-http://www.marmosetbrain.org/api/v1/cases
+https://www.marmosetbrain.org/api/v1/cases
 
 ### Example response
 ```
@@ -124,7 +124,7 @@ Property|Data Type|Description
 `comment`|String|Any comment for this tracer
 
 ### Example link
-http://www.marmosetbrain.org/api/v1/tracers
+https://www.marmosetbrain.org/api/v1/tracers
 
 ### Example response
 ```
@@ -161,7 +161,7 @@ Property|Data Type|Description
 `nodes`|Object|The child nodes of the area if it is not a leaf. Each item is keyed by the area's abbrev
 
 ### Example link
-http://www.marmosetbrain.org/api/v1/areas
+https://www.marmosetbrain.org/api/v1/areas
 
 ### Example response
 ```
@@ -195,7 +195,7 @@ http://www.marmosetbrain.org/api/v1/areas
 ```
 
 ## <a id="list_areas_flat">List areas (flattened)</a>
-Lists areas in flattened object format. The key will be the abbrev identifier of the area in the system. Only leaf nodes are listed. If a full list contains parent nodes is desired, please use http://www.marmosetbrain.org/api/v1/areas
+Lists areas in flattened object format. The key will be the abbrev identifier of the area in the system. Only leaf nodes are listed. If a full list contains parent nodes is desired, please use https://www.marmosetbrain.org/api/v1/areas
 
 ### Properties
 Property|Data Type|Description
@@ -207,7 +207,7 @@ Property|Data Type|Description
 `color_code`|String|The HEX color code for the area. The color is used throughout the website
 
 ### Example link
-http://www.marmosetbrain.org/api/v1/areas/flat
+https://www.marmosetbrain.org/api/v1/areas/flat
 
 ### Example response
 ```
@@ -251,8 +251,8 @@ Property|Data Type|Description
 `log10_flne`|Float|The strength of the connection expressed as a decimal logarithm of the fraction of extrinsic labelled neurons
 
 ### Example Links
-http://www.marmosetbrain.org/api/v1/flne_areas?area=V1
-http://www.marmosetbrain.org/api/v1/flne_areas
+https://www.marmosetbrain.org/api/v1/flne_areas?area=V1
+https://www.marmosetbrain.org/api/v1/flne_areas
 
 ### Example response
 ```
@@ -266,7 +266,7 @@ http://www.marmosetbrain.org/api/v1/flne_areas
     "flne",
     "log10_flne"
     ],
-    _comments: "# This file contains FLNe values for all areas # Columns description: # 1) Target: area receiving the projection, # 2) Source: area sending the projection, # 3) FLNe: fraction of extrinsic labelled neurons, # 4) log10_flne: log10(FLNe). # timestamp (UTC): 2018-01-16 05:11:19 # # This dataset has been downloaded from the # Marmoset Brain Connectivity Atlas # http://www.marmosetbrain.org/ # # The data is released under the terms of CC BY 4.0 license # (https://creativecommons.org/licenses/by/4.0/). # Please follow the citation policy: # http://www.marmosetbrain.org/ # ",
+    _comments: "# This file contains FLNe values for all areas # Columns description: # 1) Target: area receiving the projection, # 2) Source: area sending the projection, # 3) FLNe: fraction of extrinsic labelled neurons, # 4) log10_flne: log10(FLNe). # timestamp (UTC): 2018-01-16 05:11:19 # # This dataset has been downloaded from the # Marmoset Brain Connectivity Atlas # https://www.marmosetbrain.org/ # # The data is released under the terms of CC BY 4.0 license # (https://creativecommons.org/licenses/by/4.0/). # Please follow the citation policy: # https://www.marmosetbrain.org/ # ",
     areas: [
         [
         "OPt",
@@ -301,7 +301,7 @@ Property|Data Type|Description
 `log10_flne`|Float|Decimal logarithm of the fraction of extrinsic labelled neurons
 
 ### Example link
-http://www.marmosetbrain.org/api/v1/flne_injections?injection_id=CJ173-DY
+https://www.marmosetbrain.org/api/v1/flne_injections?injection_id=CJ173-DY
 
 ### Example response
 ```
@@ -318,7 +318,7 @@ http://www.marmosetbrain.org/api/v1/flne_injections?injection_id=CJ173-DY
         "flne",
         "log10_flne"
     ],
-    _comments: "# This file contains a FLNe values and cell count # for an injection into A4ab in the animal CJ173 # using the DY tracer # Columns description: # 1) Case_id: animal identifier, # 2) Tracer_id: tracer type, # 3) Target: area receiving the projection, # 4) Source: area sending the projection, # 5) Cell_count: the actual number of labelled # cells found in the source area, # 6) FLNe: fraction of extrinsic labelled neurons, # 7) log10_flne: log10(FLNe). # timestamp (UTC): 2018-01-16 06:00:04 # # This dataset has been downloaded from the # Marmoset Brain Connectivity Atlas # http://www.marmosetbrain.org/ # # The data is released under the terms of CC BY 4.0 license # (https://creativecommons.org/licenses/by/4.0/). # Please follow the citation policy: # http://www.marmosetbrain.org/ # ",
+    _comments: "# This file contains a FLNe values and cell count # for an injection into A4ab in the animal CJ173 # using the DY tracer # Columns description: # 1) Case_id: animal identifier, # 2) Tracer_id: tracer type, # 3) Target: area receiving the projection, # 4) Source: area sending the projection, # 5) Cell_count: the actual number of labelled # cells found in the source area, # 6) FLNe: fraction of extrinsic labelled neurons, # 7) log10_flne: log10(FLNe). # timestamp (UTC): 2018-01-16 06:00:04 # # This dataset has been downloaded from the # Marmoset Brain Connectivity Atlas # https://www.marmosetbrain.org/ # # The data is released under the terms of CC BY 4.0 license # (https://creativecommons.org/licenses/by/4.0/). # Please follow the citation policy: # https://www.marmosetbrain.org/ # ",
     areas: [
         [
         "CJ173",
@@ -356,7 +356,7 @@ Property|Data Type|Description
 `D-V`|String|Dorsoventral stereotaxic coordinate (mm): Values increase towards the dorsal direction from the interaural line
 
 ### Example link
-http://www.marmosetbrain.org/api/v1/cells?injection_id=CJ173-DY
+https://www.marmosetbrain.org/api/v1/cells?injection_id=CJ173-DY
 
 ### Example response
 ```
@@ -400,7 +400,7 @@ Property|Description
 [`injection_id`](#list_injections) (**Required**)|Unique identifier of the injection in the system
 
 ### Example link
-http://www.marmosetbrain.org/api/v1/volume_map?injection_id=CJ173-DY
+https://www.marmosetbrain.org/api/v1/volume_map?injection_id=CJ173-DY
 
 ### Response
 A binary data response containing the zip file of the results in NIfTI format.
